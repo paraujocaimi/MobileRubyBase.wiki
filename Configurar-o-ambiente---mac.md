@@ -7,6 +7,9 @@ Realizar o download pelo link https://www.java.com/pt_BR/download/mac_download.j
 
 #### **Criar arquivo .bash_profile** 
 
+O arquivo .bash_profile irá conter toda as várias de ambiente, o comando abaixo fará com que seja criado as váriaveis de ambiente para o java, e poder assim realizar os testes. 
+
+
 `cd ~`
 
 `sudo nano .bash_profile`
