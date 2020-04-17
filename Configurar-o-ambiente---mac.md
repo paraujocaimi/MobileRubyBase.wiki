@@ -3,6 +3,8 @@
 
 **Realizar download do java** 
 
+Realizar o download pelo link https://www.java.com/pt_BR/download/mac_download.jsp 
+
 **Criar arquivo .bash_profile** 
 
 `cd ~`
