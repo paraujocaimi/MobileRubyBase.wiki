@@ -1,6 +1,28 @@
 
 ### Configurar Java no mac
 
+**Criar arquivo .bash_profile** 
+
+`cd ~`
+`sudo nano .bash_profile`
+`source ~/.bash_profile`
+
+Qualquer duvida está é a url de referencia: https://engenhariade.software/questions/50980/como-criar-bash-profile-e-profile 
+
+Dentro do arquvo .bash_profile inserir este comando no final do arquivo
+
+`export JAVA_HOME=$(/usr/libexec/java_home -v 1.8)
+export ANDROID_HOME=~/Library/Android/sdk
+
+PATH=$PATH:$ANDROID_HOME/platform-tools
+PATH=$PATH:$ANDROID_HOME/tools
+PATH=$PATH:$ANDROID_HOME/tools/bin
+PATH=$PATH:$ANDROID_HOME/tools/lib
+PATH=$PATH:$JAVA_HOME/bin
+
+export PATH`
+
+
 ### Configurar Ruby no mac 
 
 Seguir as etapas do tutorial abaixo. 
