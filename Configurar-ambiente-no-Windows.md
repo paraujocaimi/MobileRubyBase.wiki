@@ -1,7 +1,3 @@
-# Etapas para rodar o projeto 
-
-## Descrição 
-
 ## Pré-requisitos
 
 - Android Studio
@@ -77,33 +73,4 @@ gem install eventmachine --platform ruby
 appium-doctor --android
 ```
 para verificar se não está faltando nada no computador.
-
-## Executar projeto
-
-### Subir aplicação 
-
-1. Abrir o Genymotion e esperar carregar o device 
-
-2. Com o promt aberto e com permissão de administrar, rodar o comando abaixo para verificar o id do device emulado 
-
- ```
- adb devices
- ``` 
-necessário para utilizar no arquivo ```appium.tx```.
-
-3. Dentro do projeto existe a pasta apk que contém o  apk para ser realizado o teste.
-
-4. No arquivo appium.txt, possui todas as caps necessárias para subir a aplicação 
-
-5. Com o comando abaixo pelo cmd a aplicação irá subir
-
-```
-appium
-``` 
- 
-6. Pelo cmd dentro da pasta que está o arquivo ```appium.tx``` e o apk,inserir o comando 
-```
-Arc
-```
-
 
