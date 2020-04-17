@@ -1,5 +1,8 @@
 
-### Configurar Java no mac
+## Configurar Java no mac
+
+***
+
 
 #### **Realizar download do java** 
 
@@ -40,13 +43,13 @@ Dentro do arquvo .bash_profile inserir este comando no final do arquivo.
 `export PATH`
 
 
-### Configurar Ruby no mac 
+## Configurar Ruby no mac 
 
 Seguir as etapas do tutorial abaixo. 
 
 http://blog.qaninja.io/instalando-ruby-nodejs-e-zsh-no-macos/ 
 
-### Configurando emulador 
+## Configurando emulador 
 
 Para gerar o emulador Android, temos duas opções utilizar o emulador do próprio android studio, ou utilizar o Genymotion.
 
@@ -60,3 +63,5 @@ https://www.virtualbox.org/wiki/Downloads
 - Instalar o Genymotion
 https://www.genymotion.com/download/ 
 
+
+***
