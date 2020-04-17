@@ -13,7 +13,7 @@ Para gerar o emulador Android, temos duas opções utilizar o emulador do própr
 
 Logo abaixo terá um mini tutorial de como configurar o Genymotion 
 
-**Genymotion **
+**Genymotion**
 
 - Instalar Virtual Box, indico buscar uma versão mais estável sempre. Quando terminar a instalção reiniciar o computador. 
 https://www.virtualbox.org/wiki/Downloads 
