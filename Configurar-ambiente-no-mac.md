@@ -46,6 +46,46 @@ Seguir as etapas do tutorial abaixo.
 
 http://blog.qaninja.io/instalando-ruby-nodejs-e-zsh-no-macos/ 
 
+## Configurar Appium
+
+Na raiz do computador instalar o appium e appium-doctor como admin
+`
+npm install -g appium
+`
+`
+npm install -g appium-doctor 
+``
+
+Dentro da pasta do projeto, onde fica o Gemfile inserir o comando 
+
+`
+bundler install
+`
+
+assim irá instalar todas as dependencias vinculadas ao arquivo Gemfile. 
+
+
+Será necessário remover um dependencia e instalar ela de forma correta, para isso remover o pacote eventmachine para instalar corretamente
+
+`
+gem uninstall eventmachine
+`
+
+para instalar pacote corretamente
+
+`
+gem install eventmachine --platform ruby
+`
+
+Após realizar a instalação de todos as dependencias necessárias rodar o
+
+`
+appium-doctor --android
+``
+
+para verificar se não está faltando nada no computador.
+
+
 ## Configurando emulador 
 
 Para gerar o emulador Android, temos duas opções utilizar o emulador do próprio android studio, ou utilizar o Genymotion.
