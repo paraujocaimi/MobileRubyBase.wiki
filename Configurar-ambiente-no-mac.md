@@ -81,7 +81,7 @@ Após realizar a instalação de todos as dependencias necessárias rodar o
 
 `
 appium-doctor --android
-``
+`
 
 para verificar se não está faltando nada no computador.
 
