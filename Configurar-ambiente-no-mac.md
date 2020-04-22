@@ -1,103 +1,160 @@
-
-## Configurar Java no mac
-
-#### **Realizar download do java** 
-
-Realizar o download pelo link https://www.java.com/pt_BR/download/mac_download.jsp 
-
-#### **Criar arquivo .bash_profile** 
-
-O arquivo .bash_profile irá conter toda as várias de ambiente, o comando abaixo fará com que seja criado as váriaveis de ambiente para o java, e poder assim realizar os testes. 
+Configuração do ambiente para MacOS Catalina
 
 
-`cd ~`
+01. Android Studio
 
-`sudo nano .bash_profile`
-
-`source ~/.bash_profile`
+Instalar o android studio https://developer.android.com/studio/index.html?hl=pt-br e após realizar o download de todos os sdk indicados.
 
 
-Qualquer duvida está é a url de referencia: https://engenhariade.software/questions/50980/como-criar-bash-profile-e-profile 
 
 
-Dentro do arquvo .bash_profile inserir este comando no final do arquivo.
 
 
-`export JAVA_HOME=$(/usr/libexec/java_home -v 1.8)`
 
-`export ANDROID_HOME=~/Library/Android/sdk`
-
-`PATH=$PATH:$ANDROID_HOME/platform-tools`
-
-`PATH=$PATH:$ANDROID_HOME/tools`
-
-`PATH=$PATH:$ANDROID_HOME/tools/bin`
-
-`PATH=$PATH:$ANDROID_HOME/tools/lib`
-
-`PATH=$PATH:$JAVA_HOME/bin`
-
-`export PATH`
+Será necessário também realizar o download do Command line pelo link  https://developer.android.com/studio.
 
 
-## Configurar Ruby no mac 
 
-Seguir as etapas do tutorial abaixo. 
 
-http://blog.qaninja.io/instalando-ruby-nodejs-e-zsh-no-macos/ 
 
-## Configurar Appium
 
-Na raiz do computador instalar o appium e appium-doctor como admin
+
+Após fazer o download e remover o zip ele vai ficar com a pasta assim 
+
+
+
+
+
+
+
+Com isso abra o terminal e chegue a pasta do Android/sdk
+
+
+
+cd ~
+
+Library/Android/sdk 
+mv tools ~Downloads/
+
 `
+
+
+
+
+Ele irá mover a pasta tools de Download para dentro da pasta ~Library/Android/sdk 
+
+
+
+
+
+
+
+Depois de todos os download abaixo é necessário adicionar o android studio as variáveis de ambiente do mac para isso, será necessário editar o arquivo .zshrc 
+
+
+`
+
+cd ~
+
+sudo nano .zshrc
+
+`
+
+E dentro do arquivo adicionar o seguinte texto: 
+
+ 
+`
+
+#ANDROID VARIABLE
+
+export ANDROID_HOME=~/Library/Android/sdk
+PATH=$PATH:$ANDROID_HOME/build-tools
+PATH=$PATH:$ANDROID_HOME/platform-tools
+PATH=$PATH:$ANDROID_HOME/tools
+PATH=$PATH:$ANDROID_HOME/tools/bin
+PATH=$PATH:$ANDROID_HOME/tools/lib
+
+export PATH
+
+`
+
+
+Ficando desta forma o arquivo. Para salvar o arquivo use o comando control + O. Para confirmar o nome do arquivo que vai ser editado clicar em return e depois clicar em control + X para finalizar o comando. 
+
+
+
+
+
+02. Realizar download do java
+
+Realizar o download pelo link https://www.java.com/pt_BR/download/mac_download.jsp
+
+
+
+Para adicionar o java a variáveis de ambiente é necessário editar o arquivo .zprofile 
+
+
+
+cd ~
+
+sudo nano .zprofile
+
+
+Dentro do arquivo adicionar o texto abaixo: 
+
+
+
+
+
+#JAVA
+export JAVA_HOME=$(/usr/libexec/java_home)
+export PATH=$JAVA_HOME/bin:$PATH
+
+
+
+
+
+
+Ficando desta forma o arquivo. Para salvar o arquivo use o comando control + O. Para confirmar o nome do arquivo que vai ser editado clicar em return e depois clicar em control + X para finalizar o comando. 
+
+
+
+
+
+
+
+
+
+03. Configurar Ruby 
+
+
+
+Seguir as etapas do tutorial abaixo.
+
+http://blog.qaninja.io/instalando-ruby-nodejs-e-zsh-no-macos/ 
+
+
+
+
+
+04. Configurar o Appium
+
+Será necessário instalar o appium por linha de comando, seguindo os comandos abaixo
+
+
+
 npm install -g appium
-`
-`
 npm install -g appium-doctor 
-``
-
-Dentro da pasta do projeto, onde fica o Gemfile inserir o comando 
-
-`
-bundler install
-`
-
-assim irá instalar todas as dependencias vinculadas ao arquivo Gemfile. 
 
 
-Será necessário remover um dependencia e instalar ela de forma correta, para isso remover o pacote eventmachine para instalar corretamente
+E após instalar executar o comando para validar que toda a configuração de variáveis de ambiente estão funcionando.
 
-`
-gem uninstall eventmachine
-`
 
-para instalar pacote corretamente
 
-`
-gem install eventmachine --platform ruby
-`
-
-Após realizar a instalação de todos as dependencias necessárias rodar o
-
-`
 appium-doctor --android
-`
-
-para verificar se não está faltando nada no computador.
 
 
-## Configurando emulador 
+O resultado esperado desta analise seja o seguinte, todas as dependências necessárias para a execução estejam em verde. 
 
-Para gerar o emulador Android, temos duas opções utilizar o emulador do próprio android studio, ou utilizar o Genymotion.
-
-Logo abaixo terá um mini tutorial de como configurar o Genymotion 
-
-**Genymotion**
-
-- Instalar Virtual Box, indico buscar uma versão mais estável sempre. Quando terminar a instalção reiniciar o computador. 
-https://www.virtualbox.org/wiki/Downloads 
-
-- Instalar o Genymotion
-https://www.genymotion.com/download/ 
 
 
