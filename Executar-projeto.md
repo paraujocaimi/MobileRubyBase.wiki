@@ -52,3 +52,6 @@ cucumber
 `
 cucumber -t @tag --format html --out log/cenarioName.html
 `
+
+
+### Se voce tiver alguns dos problemas abaixo eu resolvi seguindo o tutorial dos links abaixo: 
