@@ -57,6 +57,8 @@ cucumber -t @tag --format html --out log/cenarioName.html
 
 ### Se voce tiver alguns dos problemas abaixo eu resolvi seguindo o tutorial dos links abaixo: 
 
+- Seguir a parte 1 deste link 
+
 https://medium.com/2359media/tutorial-automated-testing-on-android-and-ios-with-appium-testng-and-java-on-mac-210119edf323
 
 https://stackoverflow.com/questions/29108172/xcrun-unable-to-find-simctl
